@@ -80,14 +80,14 @@ nav b{flex:none;font:500 13px var(--mono);margin-right:12px;letter-spacing:.04em
 
 <style>
 .agenda{margin-top:26px;border-top:1px solid var(--line)}
-.agenda a{display:grid;grid-template-columns:48px minmax(0,1.2fr) minmax(0,1fr) 60px;gap:16px;align-items:baseline;padding:16px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.agenda a{display:grid;grid-template-columns:48px minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:baseline;padding:16px 4px;border-bottom:1px solid var(--line);text-decoration:none}
 .agenda a:hover{background:var(--soft)}
 .agenda .n{font:13px var(--mono);color:var(--faint)}
 .agenda b{font-weight:400;font-size:19px}
 .agenda .on b{font-weight:700}
 .agenda .d{color:var(--mute);font-size:15px}
 .agenda .t{font:14px var(--mono);text-align:right}
-@media(max-width:640px){.agenda a{grid-template-columns:36px minmax(0,1fr) 50px}.agenda .d{grid-column:2;grid-row:2}}
+@media(max-width:640px){.agenda a{grid-template-columns:36px minmax(0,1fr)}.agenda .d{grid-column:2;grid-row:2}}
 .oq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:60px}
 .oq h2{font-size:clamp(30px,4.4vw,50px)}
 .oq ol{list-style:none;margin:0;padding:0;counter-reset:q}
@@ -100,12 +100,12 @@ nav b{flex:none;font:500 13px var(--mono);margin-right:12px;letter-spacing:.04em
 <span class="ey">AGENDA</span>
 <h2>오늘의 흐름</h2>
 <div class="agenda">
-<a href="#p1"><span class="n">01</span><b>챗봇에서 에이전트로</b><span class="d">무엇이 달라졌나</span><span class="t">15분</span></a>
-<a href="#p2"><span class="n">02</span><b>Aside, 그리고 왜 Aside인가</b><span class="d">기능 · Chrome 확장형 에이전트와의 차이</span><span class="t">20분</span></a>
-<a href="#p3"><span class="n">03</span><b>먼저 할 설정</b><span class="d">확인 규칙 · 모델 연결 · 보안</span><span class="t">10분</span></a>
-<a href="#p4" class="on"><span class="n">04</span><b>실습</b><span class="d">로그인 · 검증 · 통제 · 루틴</span><span class="t">50분</span></a>
-<a href="#p5"><span class="n">05</span><b>학생에게 가르칠 것</b><span class="d">과제 설계와 적용 계획</span><span class="t">15분</span></a>
-<a href="#closing"><span class="n">06</span><b>정리와 질문</b><span class="d"></span><span class="t">10분</span></a>
+<a href="#p1"><span class="n">01</span><b>챗봇에서 에이전트로</b><span class="d">무엇이 달라졌나</span></a>
+<a href="#p2"><span class="n">02</span><b>Aside, 그리고 왜 Aside인가</b><span class="d">기능 · Chrome 확장형 에이전트와의 차이</span></a>
+<a href="#p3"><span class="n">03</span><b>먼저 할 설정</b><span class="d">확인 규칙 · 모델 연결 · 보안</span></a>
+<a href="#p4" class="on"><span class="n">04</span><b>실습</b><span class="d">로그인 · 검증 · 통제 · 루틴</span></a>
+<a href="#p5"><span class="n">05</span><b>학생에게 가르칠 것</b><span class="d">과제 설계와 적용 계획</span></a>
+<a href="#closing"><span class="n">06</span><b>정리와 질문</b><span class="d"></span></a>
 </div>
 <div class="oq">
 <div><span class="ey">OPENING QUESTION</span><h2>한 학기 강좌 준비,<br>AI에 어디까지<br>맡기시겠습니까?</h2><p class="m">맡길 수 있는 일에 손을 들어 주세요.</p></div>
